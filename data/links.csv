@@ -1,0 +1,18 @@
+a,b,link_ab,c,d,link_cd
+15,26,Solve a two-by-two linear system,20,31,Locate the vertex to maximize a quadratic
+4,28,Apply functions in succession,6,24,Form a quadratic from a product and a linear relation
+3,16,Express a sum of cubes through sum and product,11,27,Complete the square to locate the axis of symmetry
+41,63,Compress adjacent people into blocks,48,55,Correct an overlapping count of two sets
+66,67,Count sorted positive triples of fixed sum,64,72,Classify strings or tilings by final run or tile to get a Fibonacci recurrence
+80,81,Invert the polygon angle sum formula,82,84,Use a perpendicular radius to make a right triangle
+85,105,Find a triangle median from the side lengths,74,95,Use Heron area to recover a linear dimension
+76,100,Project trapezoid legs onto the longer base,89,108,Use similar triangles induced by parallel segments
+114,139,Write summands as successive differences,120,143,Shift and subtract a weighted geometric series
+116,117,Complete squares to get conic parameters,123,136,Use known polynomial evaluations to infer values or remainders by interpolation
+149,153,Sum floors to get a factorial prime valuation,151,184,Expand positional notation in a nondecimal base
+165,170,Infer prime exponent patterns from a divisor count,156,147,Combine independent prime exponent contributions to a divisor aggregate
+175,177,Use factorial valuations to determine a divisibility threshold,154,179,Count prime exponent choices subject to divisibility constraints
+186,206,Evaluate a three-by-three determinant,198,203,Normalize a dot product for an angle or projection
+194,205,Multiply a complex argument by the exponent,199,218,Compute the perpendicular distance from a point to a plane
+226,241,Recover an individual score from two totals,228,254,Recover a whole from a known percentage of it
+231,239,Represent a ratio by multiples of one unknown,230,249,Subtract multiples via least common multiples
